@@ -11,4 +11,4 @@ Includes:
 You could use:
 * https://github.com/cosmo0/arcade-manager: it is a ridiculously and needlessly large package, and all the pre-built lists are vastly out of date.
 * https://github.com/retro-arcade-games/mame-data-manager: no binary released, so thanks for nothing.
-* https://github.com/retro-arcade-games/mame-data-manager: binary released and not ridiculous size, so you may want to check it out.
+* https://github.com/Cyborgbob/MAME-Smart-ROM-Sorter: binary released and not ridiculous size, so you may want to check it out.
