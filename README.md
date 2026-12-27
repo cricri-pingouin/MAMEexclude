@@ -1,5 +1,5 @@
 # MAMEexclude
-Excel spreadsheet that allows to build an exclude list from CatVer and parse ClrMAME Pro output to build a clean list of missing MAME sets and samples. Does NOT need to download any MAME build, it works from CatVer only: https://www.progettosnaps.net/catver/
+Excel spreadsheet that allows to build an exclude list from CatVer and parse ClrMAME Pro output to build a clean list of missing MAME sets and samples. Does NOT need to download any MAME build (although if you want to run a ClrMAME scan, you need a DAT file), it works from CatVer only: https://www.progettosnaps.net/catver/
 
 Check "Instructions" sheet for how to use.
 
