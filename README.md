@@ -8,7 +8,7 @@ Includes:
 2. Instructions on how to use this list to be excluded from a ClrMAME Pro scan.
 3. Macro for parsing a ClrMAME Pro log file and create a clean list of missing sets and samples (excluding sets listed in the "exclude" list, even if you didn't customise the scan in ClrMAME Pro as explained in point 2 above).
 
-You could use:
+Other similar tools to check out:
 * https://github.com/cosmo0/arcade-manager: it is a ridiculously and needlessly large package, and all the pre-built lists are vastly out of date.
 * https://github.com/retro-arcade-games/mame-data-manager: no binary released, so thanks for nothing.
 * https://github.com/Cyborgbob/MAME-Smart-ROM-Sorter: binary released and not ridiculous size, so you may want to check it out.
